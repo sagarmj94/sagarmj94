@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 💼 I’m currently working at **IBM** on a **USAA Financial Services – Mortgage Web Application**.<br>- 🤝 I’m looking to collaborate on React.js and Frontend projects.<br>- 💡 I’m looking for help with advanced frontend architecture and optimization.<br>- 🌱 I’m currently learning Next.js, React Native, and AI-assisted development.<br>- 💬 Ask me about React.js, JavaScript, TypeScript, Redux Toolkit, and Frontend Development.<br>- ⚡ Fun fact: I run **React.env**, a tech community with 17K+ followers.
+- 💼 I’m currently working at **IBM** on a **USAA Financial Services – Mortgage Web Application**.<br>- 🤝 Open to collaborating on innovative React.js and Frontend Engineering projects.- 💡 Passionate about frontend architecture, performance engineering, and building scalable solutions.<br>- 🌱 Continuously exploring Next.js, React Native, AI-assisted development, and modern frontend technologies.<br>- 💬 Ask me about React.js, JavaScript (ES6+), TypeScript, Redux Toolkit, Next.js, and Frontend Architecture.<br>- ⚡ Building React.env, a developer community with 17K+ followers, sharing knowledge and insights on modern frontend technologies.
 
 
 ## 🌐 Socials:
